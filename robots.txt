@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://plus.yaajes.com/sitemap.xml

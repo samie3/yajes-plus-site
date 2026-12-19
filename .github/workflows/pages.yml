@@ -1,0 +1,46 @@
+name: Deploy site
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  repository_dispatch:
+    types: [release]
+  schedule:
+    - cron: "23 */3 * * *"
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Point the download at the latest release
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 .github/refresh.py
+      - name: Skip scheduled runs when the live site already serves this release
+        id: check
+        run: |
+          live=$(curl -fsS https://plus.yaajes.com/release.json | jq -r .msi_url || true)
+          now=$(jq -r .msi_url release.json)
+          echo "live=$live now=$now"
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$live" = "$now" ]; then echo "skip=true" >> "$GITHUB_OUTPUT"; fi
+      - if: steps.check.outputs.skip != 'true'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+      - if: steps.check.outputs.skip != 'true'
+        id: deploy
+        uses: actions/deploy-pages@v4
