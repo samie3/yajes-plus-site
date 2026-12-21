@@ -40,7 +40,7 @@
 </div>
 </header>
 <main id="main">
-<div class="page-head"><div class="wrap narrow"><h1>Yajes Plus Terms and Privacy Policy</h1><p>Last updated: 18 December 2026</p>
+<div class="page-head"><div class="wrap narrow"><h1>Yajes Plus Terms and Privacy Policy</h1><p>Last updated: 21 December 2026</p>
 <ul class="toc" aria-label="Contents"><li><a href="#s1">Your data stays on your PC</a></li><li><a href="#s2">Connecting Google (optional)</a></li><li><a href="#s3">License and terms of use</a></li><li><a href="#s4">Changes</a></li><li><a href="#s5">Contact</a></li></ul></div></div>
 <div class="article"><div class="wrap narrow"><p>Yajes Plus is a Windows desktop app for WhatsApp campaigns, contacts and Google Maps leads. This page sets out the terms for using the app and how your information is handled.</p>
 
@@ -52,12 +52,13 @@
 </ul>
 
 <h2 id="s2">2. Connecting Google (optional)</h2>
-<p>The connection is off until you press "Connect Google" in Settings › Integrations, and the rest of the app works without it. When you connect, Google asks you to allow these permissions:</p>
+<p>The connection is off until you press "Connect Google" in Settings › Integrations, and the rest of the app works without it. When you connect, Google asks only for your email address and for access to the files Yajes Plus itself creates. Contacts and Calendar are asked separately, the first time you use a feature that needs them, and you can say no to each one:</p>
 <ul>
-<li><strong>Google Contacts:</strong> saves the numbers you choose to your contacts under the label "Yajes Plus", and reads names and phone numbers when you import contacts or to skip numbers you already have.</li>
-<li><strong>Google Calendar events:</strong> adds a follow-up reminder when you ask for one, and adds, updates or removes a campaign's event when you turn on "Add to Google Calendar".</li>
-<li><strong>Google Sheets (files created by the app only):</strong> creates a new sheet when you press "Export to Google Sheets". The app cannot see the rest of your Drive.</li>
-<li><strong>Email address and basic profile:</strong> shows which Google account is connected.</li>
+<li><strong>Email address</strong> (<code>openid</code>, <code>email</code>), asked when you connect: shows which Google account is connected.</li>
+<li><strong>Google Sheets, files created by the app only</strong> (<code>drive.file</code>), asked when you connect: creates a new sheet when you press "Export to Google Sheets". The app cannot see the rest of your Drive.</li>
+<li><strong>Read Google Contacts</strong> (<code>contacts.readonly</code>), asked the first time you press "Import from Google Contacts": reads your contacts' names and phone numbers once, to add the numbers you do not have yet to your list in Yajes Plus.</li>
+<li><strong>Google Contacts</strong> (<code>contacts</code>), asked the first time you press "Save to Google Contacts": saves the numbers you choose to your contacts under the label "Yajes Plus", and reads your contacts' phone numbers to skip numbers you already have.</li>
+<li><strong>Google Calendar events</strong> (<code>calendar.events</code>), asked the first time you press "Remind me to follow up" or turn on "Add to Google Calendar" for a campaign: adds that reminder, and adds, updates or removes that campaign's event.</li>
 </ul>
 <p>Google data is used only for the action you start, at the time you start it. Yajes Plus does not read your Google data in the background, does not send it to us or to anyone else, does not use it for advertising, and does not use it to train AI or machine learning models.</p>
 <p>Sign-in happens on Google's own page in your browser; the app never sees your password. Access keys are stored only on your PC, encrypted with Windows data protection for your user account.</p>
@@ -83,7 +84,8 @@
 <div class="wrap">
 <nav aria-label="Site links">
 <a href="/en/start/">Start guide</a>
-<a href="/en/terms/">Terms and privacy</a>
+<a href="/en/terms/">Terms</a>
+<a href="/en/privacy/">Privacy policy</a>
 <a href="mailto:help@yaajes.com">Help: <span class="ltr">help@yaajes.com</span></a>
 <a href="https://yaajes.com">Yajes store: <span class="ltr">yaajes.com</span></a>
 <a href="/terms/" hreflang="ar" lang="ar">العربية</a>
