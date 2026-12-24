@@ -1,8 +1,8 @@
 {
- "version": "1.0.10",
- "msi_name": "YajesPlus-1.0.10.msi",
- "msi_url": "https://github.com/samie3/YajesPlus-/releases/download/v1.0.10/YajesPlus-1.0.10.msi",
- "size": 8450048,
- "sha256": "00c15f328e4e6fab17dc320b9cea82e5c03b25b780bf4ccb4fda2c4f4f48504a",
- "published": "2026-12-19T13:16:35Z"
+ "version": "1.0.20",
+ "msi_name": "YajesPlus-1.0.20.msi",
+ "msi_url": "https://github.com/samie3/YajesPlus-/releases/download/v1.0.20/YajesPlus-1.0.20.msi",
+ "size": 8908800,
+ "sha256": "0900668b8816a33790deb5256aebea35efd47975913e3ad8bf85ae7ea1c91f5e",
+ "published": "2026-12-22T12:59:40Z"
 }
