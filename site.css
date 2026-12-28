@@ -148,3 +148,6 @@ html[dir=rtl] .flip{transform:scaleX(-1)}
 .foot a{color:var(--ink-soft);text-decoration:none}
 .foot a:hover{color:var(--brand);text-decoration:underline}
 .ltr{direction:ltr;unicode-bidi:isolate}
+
+/* Microsoft Store badge (official artwork from get.microsoft.com, unchanged) */
+.store-badge{display:inline-flex;line-height:0;border-radius:6px}.store-badge img{height:48px;width:auto}.store-badge:focus-visible{outline:2px solid currentColor;outline-offset:3px}.store-alt{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:14px}
